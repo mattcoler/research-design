@@ -25,4 +25,4 @@ section: Content
 - [AI scenario sort]({{ '/games/' | relative_url }}#ai-scenario-sort) (Class 1)
 - [Ethics card game]({{ '/games/' | relative_url }}#ethics-card-game) (Class 7)
 - [LEGO reproducibility challenge]({{ '/games/' | relative_url }}#lego-reproducibility-challenge) (Class 11)
-- [Research Futures]({{ '/games/' | relative_url }}#research-futures) (Class 13)
+- [Research Futures]({{ '/games/' | relative_url }}#research-futures) (Class 12)

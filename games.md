@@ -73,15 +73,21 @@ The challenge is adapted from the LEGO® Metadata for Reproducibility game pack 
 
 ## Research Futures
 
-Research Futures runs during the poster session in Class 13 ({% include classdate.html n="13" fmt="short" %}). Every student and guest gets five Research Futures grant notes and invests them in the projects they would fund.
+Research Futures runs in Class 12 ({% include classdate.html n="12" fmt="short" %}), after the pitch rounds. Bring your poster (A3 printout or PDF on a laptop). Every student gets five Research Futures grant notes and invests them in the projects they would fund, three days before the poster session.
 
 ### Rules
 
 - You have €100,000: five notes of €20,000.
 - Invest in posters other than your own. Several notes on one poster is fine.
-- Write one reason on every note, then put it in the envelope on the poster's board.
+- On every note, write why you'd fund the project and what would make you invest more, then put it in the envelope next to the poster.
 - Notes without a reason don't count.
 
-Each note has two lines to fill in: "Invested in (poster by):" and "Because:".
+Each note has three lines to fill in: "Invested in (poster by):", "Because:" and "I'd invest more if:".
 
-[Learning log entry 5]({{ '/assignments/learning-log/' | relative_url }}#entry-5) follows once the results are in.
+### After investing
+
+1. **Count (4 minutes).** Empty your envelope, add up the money and read every note.
+2. **Talk (8 minutes).** In groups of three or four, two minutes per poster: what did the notes tell you?
+3. **Decide (6 minutes).** Three changes before Friday: one to the main message, one to the layout, one to the text.
+
+Not graded. Keep your notes: they are feedback on your poster and your proposal.

@@ -108,15 +108,15 @@ classes:
   - n: 12
     week: 7
     date: 2027-03-16
-    topic: "Science communication: pitch + poster clinic"
-    unit: 5
-  - n: 13
-    week: 7
-    date: 2027-03-19
-    topic: Poster session + Research Futures challenge
+    topic: "Science communication: pitch + Research Futures challenge"
     unit: 5
     read:
       - {label: Research Futures challenge, url: /games/#research-futures}
+  - n: 13
+    week: 7
+    date: 2027-03-19
+    topic: Poster session + guest Q&A
+    unit: 5
     log: 5
 
 # The field trip replaces one class.
