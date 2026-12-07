@@ -78,8 +78,8 @@ At home, answer the four questions. End w/ what DuST changes in your project.
 
 ### Entry 4 · Class 11, {% include classdate.html n="11" fmt="short" %} · after the [LEGO challenge]({{ '/games/' | relative_url }}#lego-reproducibility-challenge) (7 minutes)
 
-- What did you leave out of your instructions because it seemed obvious?
-- Which detail of your own study is like that, and where in your methods section does it go?
+- Did the results match what you predicted? Name one thing besides the documentation that could explain them.
+- Which detail of your own study would a reader have to guess, and where in your methods section does it go?
 
 <a id="entry-5"></a>
 
@@ -98,7 +98,7 @@ Do a short version of that game at home, then write the entry by hand in your no
 
 - Class 1: sort the six scenario cards (A-F) on your own into appropriate, depends and inappropriate, then compare your sort w/ the photo of the class board. Write about where you disagreed with the room.
 - Class 7: take three dilemma cards. For each, choose A or B and the value you'd play, then compare w/ the groups' record sheets. Write about a dilemma where your value would have lost.
-- Class 11: document a small build (bricks, a paper fold, or a ten-step drawing) in words and sketches only. Give the instructions to someone outside the course and watch them rebuild it without asking questions. Write about where the rebuild first went wrong.
+- Class 11: document a small build (bricks, a paper fold, or a ten-step drawing) twice: once in free text, once as numbered steps w/ a parts list. Give each version to a different person outside the course and watch them rebuild it without asking questions. Score both rebuilds w/ the class rubric (photo of the board in BrightSpace) and write about which version did better and why.
 - Class 13: read three classmates' poster PDFs and fill in the evaluation form for each. In entry 5, replace the poster question w/ the question you'd have asked at the poster you understood least. Same deadline as entry 5.
 - DuST: tell me beforehand and I'll set an alternative task.
 
