@@ -8,7 +8,7 @@ parent:
 
 # PRISMA: documenting a literature search
 
-PRISMA is how we report a literature search in this course. A documented search lets someone else rerun it and get roughly the same set of papers, and the PRISMA flow diagram shows every number from the first hits to the papers you kept. You hand in your search log as part 4 of [Checkpoint 2]({{ '/assignments/checkpoint-2/' | relative_url }}). We work through it in Class 3 ({% include classdate.html n="3" fmt="medium" %}).
+PRISMA is how we report a literature search in this course. A documented search lets someone else rerun it and get roughly the same set of papers, and the PRISMA flow diagram shows every number from the first hits to the papers you kept. You hand in your search log as part 4 of your [first draft]({{ '/assignments/first-draft/' | relative_url }}). We work through it in Class 3 ({% include classdate.html n="3" fmt="medium" %}).
 
 ## From a question to a search
 

@@ -108,7 +108,7 @@ Stronger: "With native Mandarin and phonetics training, I can annotate tone erro
 2. Rate each gap on every TIPS criterion: strong, needs work, or weak. Note one reason per rating.
 3. Drop any gap that is weak on Practical feasibility.
 4. Among the rest, prefer gaps that are strong on Theoretical significance or Impact potential.
-5. Compare your 2-3 gaps in a small table. A table is fine in Checkpoint 2, part 3.
+5. Compare your 2-3 gaps in a small table. A table is fine in the first draft, part 3.
 
 ### Check the gap is real
 
@@ -156,7 +156,7 @@ Stronger: "Studies of accent bias in ASR have compared read speech across Englis
 ## Where TIPS is used in this course
 
 - Class 5 ({% include classdate.html n="5" fmt="medium" %}): gap identification and positioning.
-- Checkpoint 2, part 3: 2-3 gaps evaluated with TIPS (due {% include deadline.html id="cp2_due" fmt="medium" %}).
+- First draft, part 3: 2-3 gaps evaluated with TIPS (due {% include deadline.html id="draft_due" fmt="medium" %}).
 - Class 6 onward: your strongest gap becomes the basis for your hypothesis.
 
 ## References

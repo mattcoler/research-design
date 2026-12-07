@@ -32,16 +32,16 @@ Dates, handouts and deadlines are on the [schedule]({{ '/schedule/' | relative_u
 | Component | Weight |
 | :---- | :---- |
 | [Learning log]({{ '/assignments/learning-log/' | relative_url }}) | 10% |
-| [Checkpoint 2]({{ '/assignments/checkpoint-2/' | relative_url }}) | 10% |
-| Peer review of Checkpoint 2 | 5% |
+| [First draft]({{ '/assignments/first-draft/' | relative_url }}) | 10% |
+| Peer review of the first draft | 5% |
 | [Communication portfolio]({{ '/assignments/communication-portfolio/' | relative_url }}): blog post, poster, presentation | 20% |
 | Peer review of the communication portfolio | 5% |
 | [Research proposal]({{ '/assignments/research-proposal/' | relative_url }}) | 45% |
 | Participation | 5% |
 
-The learning log and the peer reviews are graded for completion. Checkpoint 2, the portfolio and the proposal are graded with the rubric in each brief. Peer reviews run in FeedbackFruits.
+The learning log and the peer reviews are graded for completion. The first draft, the portfolio and the proposal are graded with the rubric in each brief. Peer reviews run in FeedbackFruits.
 
-You write Checkpoint 2, the blog post and the proposal in Google Docs and share them through BrightSpace, so the version history is visible. The learning log you write by hand.
+You write the first draft, the blog post and the proposal in Google Docs and share them through BrightSpace, so the version history is visible. The learning log you write by hand.
 
 Participation is self-assessed: after Class 13 you rate your preparation, your part in class and your help to others in a short form in BrightSpace.
 

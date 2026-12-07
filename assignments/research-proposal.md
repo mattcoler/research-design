@@ -16,17 +16,17 @@ parent:
 
 **Length:** 3,500-4,500 words, excluding title page, references and appendices
 
-**Builds on:** Checkpoint 2, your learning log and the work from Classes 2-11
+**Builds on:** your first draft, your learning log and the work from Classes 2-11
 
 ## Purpose
 
 Write the proposal for the study you would carry out as your master's thesis. A reader should finish it knowing what you will ask, why it matters, what you expect to find, how you will find out, and why your plan is realistic. You are not reporting results: this is a plan, argued well enough that a supervisor or an ethics committee could approve it.
 
-Most of the material already exists. Class 2 gave you your RQ, and Checkpoint 2 gives you the search, analysis, synthesis and gaps. Class 6 gave you a hypothesis and the chain from gap to result; Class 7 an ethics choice; Class 8 a method, risks and a pilot; Class 9 a revision plan; Class 11 a data plan. The proposal pulls these into one argument and fills in what's missing.
+Most of the material already exists. Class 2 gave you your RQ, and the first draft gives you the search, analysis, synthesis and gaps. Class 6 gave you a hypothesis and the chain from gap to result; Class 7 an ethics choice; Class 8 a method, risks and a pilot; Class 9 a revision plan; Class 11 a data plan. The proposal pulls these into one argument and fills in what's missing.
 
 ## How to submit
 
-Write the proposal directly in Google Docs. Continuing in your Checkpoint 2 document is fine, and makes the history easier to follow. Share the link in BrightSpace with View access before the deadline, so I can see the full version history: when text was added, revised, moved or deleted. The assignment assesses how you develop and refine the proposal, as well as the final text. Documents that show a single bulk insertion of text or minimal revision will not be accepted for full credit.
+Write the proposal directly in Google Docs. Continuing in your first draft document is fine, and makes the history easier to follow. Share the link in BrightSpace with View access before the deadline, so I can see the full version history: when text was added, revised, moved or deleted. The assignment assesses how you develop and refine the proposal, as well as the final text. Documents that show a single bulk insertion of text or minimal revision will not be accepted for full credit.
 
 - ✅ Good signs: writing over many sessions, visible revision and reorganisation, sections that change after feedback
 - ⚠️ Warning signs: large blocks inserted at once, almost no edits, perfectly formatted on first draft
@@ -54,7 +54,7 @@ A specific title, and an abstract that states the problem, the research question
 - Critical, using MERC: where the evidence is strong, where it is thin, and what the methods can and can't show
 - Ends on the gap your study fills, with a short TIPS justification (Theoretical significance, Impact, Practical feasibility, Strategic positioning)
 
-Revise your Checkpoint 2 text; don't paste it in unchanged.
+Revise your first draft text; don't paste it in unchanged.
 
 ### 4. Hypothesis or expected outcome (200-300 words)
 
@@ -95,7 +95,7 @@ APA 7th edition, one alphabetised list. Every in-text citation appears here; eve
 
 ### Appendices (not in word count)
 
-- **Revision note (150-250 words):** the most important changes since Checkpoint 2, and which peer or instructor feedback prompted them. Name one comment you decided not to act on, and why.
+- **Revision note (150-250 words):** the most important changes since the first draft, and which peer or instructor feedback prompted them. Name one comment you decided not to act on, and why.
 - AI usage statement, if applicable
 - Optional: pilot materials, consent form draft, data management table
 

@@ -59,7 +59,7 @@ classes:
     read:
       - {label: MERC, url: /frameworks/merc/}
       - {label: peer review guidelines, url: /frameworks/peer-review/}
-    assign: {label: Checkpoint 2, url: /assignments/checkpoint-2/}
+    assign: {label: First draft, url: /assignments/first-draft/}
   - n: 5
     week: 3
     date: 2027-02-16
@@ -89,7 +89,7 @@ classes:
   - n: 9
     week: 5
     date: 2027-03-05
-    topic: Peer review intensive (Checkpoint 2)
+    topic: Peer review intensive (first draft)
     unit: 4
     assign: {label: Research proposal, url: /assignments/research-proposal/}
   - n: 10
@@ -133,9 +133,9 @@ fieldtrip:
 # For a deadline without a fixed date yet, leave date empty and fill in
 # long and short (the wording shown on the site).
 deadlines:
-  - id: cp2_due
-    url: /assignments/checkpoint-2/
-    label: Checkpoint 2
+  - id: draft_due
+    url: /assignments/first-draft/
+    label: First draft
     date: 2027-02-28
     time: "23:59"
   - id: log_dust
@@ -143,8 +143,8 @@ deadlines:
     label: Learning log entry 3 (DuST)
     date: 2027-03-03
     time: "23:59"
-  - id: cp2_review
-    label: Peer review of Checkpoint 2 (FeedbackFruits)
+  - id: draft_review
+    label: Peer review of the first draft (FeedbackFruits)
     date: 2027-03-03
     time: "23:59"
   - id: blog_due

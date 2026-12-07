@@ -8,7 +8,7 @@ section: Content
 ## [Assignments]({{ '/assignments/' | relative_url }})
 
 - [Learning log]({{ '/assignments/learning-log/' | relative_url }}): five handwritten entries, after the games and DuST
-- [Checkpoint 2]({{ '/assignments/checkpoint-2/' | relative_url }}): critical analysis, synthesis, gaps and your search log
+- [First draft]({{ '/assignments/first-draft/' | relative_url }}): critical analysis, synthesis, gaps and your search log
 - [Communication portfolio]({{ '/assignments/communication-portfolio/' | relative_url }}): blog post, poster and presentation
 - [Research proposal]({{ '/assignments/research-proposal/' | relative_url }})
 
