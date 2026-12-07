@@ -117,7 +117,6 @@ classes:
     date: 2027-03-19
     topic: Poster session + guest Q&A
     unit: 5
-    log: 5
 
 # The field trip replaces one class.
 fieldtrip:
@@ -160,6 +159,11 @@ deadlines:
     url: /assignments/communication-portfolio/
     label: "Communication portfolio: poster PDF"
     date: 2027-03-15
+    time: "23:59"
+  - id: log_final
+    url: /assignments/learning-log/#entry-5
+    label: Learning log entry 5 (looking back)
+    date: 2027-03-21
     time: "23:59"
   - id: participation
     label: Participation self-assessment
