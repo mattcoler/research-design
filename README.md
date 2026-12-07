@@ -30,7 +30,7 @@ GitHub Pages builds the site automatically with Jekyll every time something is c
 2. Make the change. Pages are plain Markdown: `#` for headings, `-` for bullet points, `**bold**`.
 3. Click **Commit changes**. The live site updates a minute or two later.
 
-Leave the bits in `{% ... %}` and `{{ ... }}` alone. They pull in dates and links. For example `{% include classdate.html n="9" %}` prints the date of Class 9, and `{% include deadline.html id="cp2_due" time="y" %}` prints the Checkpoint 2 deadline with its time. The ids are listed under `deadlines:` in `_data/schedule.yml`.
+Leave the bits in `{% ... %}` and `{{ ... }}` alone. They pull in dates and links. For example `{% include classdate.html n="9" %}` prints the date of Class 9, and `{% include deadline.html id="draft_due" time="y" %}` prints the first draft deadline with its time. The ids are listed under `deadlines:` in `_data/schedule.yml`.
 
 ## Rolling over to a new year
 

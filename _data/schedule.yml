@@ -59,7 +59,7 @@ classes:
     read:
       - {label: MERC, url: /frameworks/merc/}
       - {label: peer review guidelines, url: /frameworks/peer-review/}
-    assign: {label: Checkpoint 2, url: /assignments/checkpoint-2/}
+    assign: {label: First draft, url: /assignments/first-draft/}
   - n: 5
     week: 3
     date: 2027-02-16
@@ -89,7 +89,7 @@ classes:
   - n: 9
     week: 5
     date: 2027-03-05
-    topic: Peer review intensive (Checkpoint 2)
+    topic: Peer review intensive (first draft)
     unit: 4
     assign: {label: Research proposal, url: /assignments/research-proposal/}
   - n: 10
@@ -108,16 +108,15 @@ classes:
   - n: 12
     week: 7
     date: 2027-03-16
-    topic: "Science communication: pitch + poster clinic"
-    unit: 5
-  - n: 13
-    week: 7
-    date: 2027-03-19
-    topic: Poster session + Research Futures challenge
+    topic: "Science communication: pitch + Research Futures challenge"
     unit: 5
     read:
       - {label: Research Futures challenge, url: /games/#research-futures}
-    log: 5
+  - n: 13
+    week: 7
+    date: 2027-03-19
+    topic: Poster session + guest Q&A
+    unit: 5
 
 # The field trip replaces one class.
 fieldtrip:
@@ -133,9 +132,9 @@ fieldtrip:
 # For a deadline without a fixed date yet, leave date empty and fill in
 # long and short (the wording shown on the site).
 deadlines:
-  - id: cp2_due
-    url: /assignments/checkpoint-2/
-    label: Checkpoint 2
+  - id: draft_due
+    url: /assignments/first-draft/
+    label: First draft
     date: 2027-02-28
     time: "23:59"
   - id: log_dust
@@ -143,8 +142,8 @@ deadlines:
     label: Learning log entry 3 (DuST)
     date: 2027-03-03
     time: "23:59"
-  - id: cp2_review
-    label: Peer review of Checkpoint 2 (FeedbackFruits)
+  - id: draft_review
+    label: Peer review of the first draft (FeedbackFruits)
     date: 2027-03-03
     time: "23:59"
   - id: blog_due
@@ -160,6 +159,11 @@ deadlines:
     url: /assignments/communication-portfolio/
     label: "Communication portfolio: poster PDF"
     date: 2027-03-15
+    time: "23:59"
+  - id: log_final
+    url: /assignments/learning-log/#entry-5
+    label: Learning log entry 5 (looking back)
+    date: 2027-03-21
     time: "23:59"
   - id: participation
     label: Participation self-assessment

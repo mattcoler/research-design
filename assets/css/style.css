@@ -38,7 +38,8 @@ th, td { text-align: left; vertical-align: top; padding: .5rem .6rem; border-bot
 th { border-bottom: 2px solid var(--rugcyan); }
 tr.unit td { background: var(--shade); font-weight: bold; padding-top: .9rem; }
 tr.due td { color: var(--muted); font-size: .9rem; }
-tr.due td.what::before { content: "Due: "; font-weight: bold; color: var(--rugred); }
+tr.due td.what { color: var(--rugred); font-weight: bold; }
+.schedule th:last-child { color: var(--rugred); }
 tr.trip td { font-style: italic; }
 .nowrap { white-space: nowrap; }
 @media (max-width: 40rem) { .schedule th:nth-child(2), .schedule td:nth-child(2) { display: none; } }

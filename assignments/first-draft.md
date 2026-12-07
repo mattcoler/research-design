@@ -1,20 +1,20 @@
 ---
-title: Checkpoint 2
+title: First draft
 section: Content
 parent:
   title: Assignments
   url: /assignments/
 ---
 
-# Checkpoint 2
+# First draft
 
-**Weight:** 10% (plus 5% for your peer review of others' checkpoints)
+**Weight:** 10% (plus 5% for your peer reviews of two classmates' drafts)
 
 **Assigned:** Class 4, {% include classdate.html n="4" %}
 
-**Due:** {% include deadline.html id="cp2_due" time="y" %}
+**Due:** {% include deadline.html id="draft_due" time="y" %}
 
-**Peer review due:** {% include deadline.html id="cp2_review" time="y" %} (FeedbackFruits)
+**Peer review due:** {% include deadline.html id="draft_review" time="y" %} (FeedbackFruits)
 
 **Used in:** Class 9, {% include classdate.html n="9" %} (peer review intensive)
 
@@ -22,11 +22,11 @@ parent:
 
 Transform your literature search into critical analysis. Move from discovering research to evaluating it: identifying patterns, contradictions, and real opportunities for contribution.
 
-**Important context:** Checkpoint 2 is the basis for the course's main peer review round. Two classmates review it in FeedbackFruits by {% include deadline.html id="cp2_review" fmt="medium" %}, and in Class 9 ({% include classdate.html n="9" fmt="medium" %}) we work through those reviews together. Your analysis becomes part of the draft proposal you share with peers, so this work feeds directly into collaborative feedback.
+**Important context:** The first draft is the basis for the course's main peer review round. Two classmates review it in FeedbackFruits by {% include deadline.html id="draft_review" fmt="medium" %}, and in Class 9 ({% include classdate.html n="9" fmt="medium" %}) we work through those reviews together. It's the first version of your proposal's literature section, so this work feeds directly into collaborative feedback and into the proposal.
 
 ## How to submit
 
-You must write your checkpoint directly in Google Docs and share the link in BrightSpace with View access before the deadline. This is required so I can view the full version history, including when text was added, revised, moved, or deleted over time. This requirement exists because the assignment assesses how you develop and refine your research thinking, as well as the final product. Documents that show a single bulk insertion of text or minimal revision will not be accepted for full credit.
+You must write your draft directly in Google Docs and share the link in BrightSpace with View access before the deadline. This is required so I can view the full version history, including when text was added, revised, moved, or deleted over time. This requirement exists because the assignment assesses how you develop and refine your research thinking, as well as the final product. Documents that show a single bulk insertion of text or minimal revision will not be accepted for full credit.
 
 - ✅ Good signs: incremental writing over multiple sessions, visible deletion/revision, reorganization, gradual refinement
 - ⚠️ Warning signs: single large text insertions at the level of sentences, minimal edits, perfectly formatted on first draft, no visible struggle
@@ -36,7 +36,7 @@ If you use AI tools, include a short AI usage statement as described in our [cla
 
 ## What to submit
 
-Write Checkpoint 2 in one Google Doc and keep using it through to the proposal. Open it with your current RQ in one sentence, then add the sections below.
+Write the first draft in one Google Doc and keep using it through to the proposal. Open it with your current RQ in one sentence, then add the sections below.
 
 ### 1. Critical analysis of key papers (800-1,200 words)
 

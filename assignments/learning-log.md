@@ -12,9 +12,9 @@ parent:
 
 **Format:** handwritten, in the notebook you get in Class 1
 
-**Entries:** Class 1 ({% include classdate.html n="1" fmt="short" %}), Class 7 ({% include classdate.html n="7" fmt="short" %}), DuST ({% include tripdate.html fmt="short" %}), Class 11 ({% include classdate.html n="11" fmt="short" %}), Class 13 ({% include classdate.html n="13" fmt="short" %})
+**Entries:** Class 1 ({% include classdate.html n="1" fmt="short" %}), Class 7 ({% include classdate.html n="7" fmt="short" %}), DuST ({% include tripdate.html fmt="short" %}), Class 11 ({% include classdate.html n="11" fmt="short" %}), and one at home after the poster session
 
-**Submit:** a photo of each entry in BrightSpace before you leave the room; the DuST entry by {% include deadline.html id="log_dust" fmt="medium" time="y" %}
+**Submit:** a photo of each entry in BrightSpace before you leave the room; the DuST entry by {% include deadline.html id="log_dust" fmt="medium" time="y" %}; entry 5 by {% include deadline.html id="log_final" fmt="medium" time="y" %}
 
 ## Purpose
 
@@ -30,10 +30,10 @@ You may have read that handwriting beats typing for memory. The best-known study
 
 ## How it works
 
-- The last minutes of Classes 1, 7, 11 and 13 are set aside for the log. At DuST you take notes on the day and finish the entry at home.
+- The last minutes of Classes 1, 7 and 11 are set aside for the log. At DuST you take notes on the day and finish the entry at home. Entry 5 you write at home after the poster session.
 - Half a page to a page per entry is plenty. The DuST entry can run to two pages.
 - Write in English. Handwriting, spelling and grammar aren't graded.
-- Before you leave the room, photograph the entry and upload it to BrightSpace. Keep the notebook: you reread it in Class 13, and it helps w/ the revision note in your proposal.
+- Before you leave the room, photograph the entry and upload it to BrightSpace. Keep the notebook: you reread it for entry 5, and it helps w/ the revision note in your proposal.
 - If you miss a class with a log entry, do the make-up for that game (see below) and upload the entry within a week.
 - I'm the only one who reads your entries.
 
@@ -83,7 +83,9 @@ At home, answer the four questions. End w/ what DuST changes in your project.
 
 <a id="entry-5"></a>
 
-### Entry 5 · Class 13, {% include classdate.html n="13" fmt="short" %} · after the poster session and [Research Futures]({{ '/games/' | relative_url }}#research-futures) (8 minutes)
+### Entry 5 · at home, after the poster session on {% include classdate.html n="13" fmt="short" %} (due {% include deadline.html id="log_final" fmt="short" time="y" %})
+
+Write it within a day or two of the session, while the questions from your poster are still fresh.
 
 - Reread entry 1 first. What has changed in what you want to study, and what changed it?
 - Which question at your poster couldn't you answer?
@@ -97,7 +99,7 @@ Do a short version of that game at home, then write the entry by hand in your no
 - Class 1: sort the six scenario cards (A-F) on your own into appropriate, depends and inappropriate, then compare your sort w/ the photo of the class board. Write about where you disagreed with the room.
 - Class 7: take three dilemma cards. For each, choose A or B and the value you'd play, then compare w/ the groups' record sheets. Write about a dilemma where your value would have lost.
 - Class 11: document a small build (bricks, a paper fold, or a ten-step drawing) in words and sketches only. Give the instructions to someone outside the course and watch them rebuild it without asking questions. Write about where the rebuild first went wrong.
-- Class 13: read three classmates' poster PDFs and invest five €20,000 notes, one reason per note. Write about the reason you found hardest to write. Upload by {% include deadline.html id="participation" fmt="medium" %}.
+- Class 13: read three classmates' poster PDFs and fill in the evaluation form for each. In entry 5, replace the poster question w/ the question you'd have asked at the poster you understood least. Same deadline as entry 5.
 - DuST: tell me beforehand and I'll set an alternative task.
 
 Make-ups are graded the same way as entries written in class.

@@ -8,7 +8,7 @@ section: Content
 Each brief includes its rubric. Weights are in the [syllabus]({{ '/syllabus/' | relative_url }}#assessment), deadlines on the [schedule]({{ '/schedule/' | relative_url }}). You submit in BrightSpace.
 
 - [Learning log]({{ '/assignments/learning-log/' | relative_url }})
-- [Checkpoint 2]({{ '/assignments/checkpoint-2/' | relative_url }})
+- [First draft]({{ '/assignments/first-draft/' | relative_url }})
 - [Communication portfolio]({{ '/assignments/communication-portfolio/' | relative_url }})
 - [Research proposal]({{ '/assignments/research-proposal/' | relative_url }})
 

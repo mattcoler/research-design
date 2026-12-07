@@ -15,7 +15,7 @@ Critical appraisal is the systematic evaluation of research to judge trustworthi
 - **R**elevance: how does this work connect to your research question?
 - **C**ontribution: what does this study add to the field?
 
-We introduce MERC in Class 4 ({% include classdate.html n="4" fmt="medium" %}), and you use it in [Checkpoint 2]({{ '/assignments/checkpoint-2/' | relative_url }}), part 1. The MERC analysis worksheet, with space for your notes on each paper, is in BrightSpace. The questions on the worksheet are below.
+We introduce MERC in Class 4 ({% include classdate.html n="4" fmt="medium" %}), and you use it in your [first draft]({{ '/assignments/first-draft/' | relative_url }}), part 1. The MERC analysis worksheet, with space for your notes on each paper, is in BrightSpace. The questions on the worksheet are below.
 
 ## Paper details
 
