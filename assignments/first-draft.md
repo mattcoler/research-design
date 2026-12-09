@@ -24,7 +24,7 @@ Transform your literature search into critical analysis. Move from discovering r
 
 ## How to submit
 
-You must write your draft directly in Google Docs and share the link in BrightSpace with View access before the deadline. This is required so I can view the full version history, including when text was added, revised, moved, or deleted over time. This requirement exists because the assignment assesses how you develop and refine your research thinking, as well as the final product. Documents that show a single bulk insertion of text or minimal revision will not be accepted for full credit.
+You must write your draft directly in Google Docs and share the link in BrightSpace with Edit access before the deadline. This is required so I can view the full version history, including when text was added, revised, moved, or deleted over time. This requirement exists because the assignment assesses how you develop and refine your research thinking, as well as the final product. Documents that show a single bulk insertion of text or minimal revision will not be accepted for full credit.
 
 - ✅ Good signs: incremental writing over multiple sessions, visible deletion/revision, reorganization, gradual refinement
 - ⚠️ Warning signs: single large text insertions at the level of sentences, minimal edits, perfectly formatted on first draft, no visible struggle
