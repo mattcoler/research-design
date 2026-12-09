@@ -22,7 +22,7 @@ parent:
 
 Write the proposal for the study you would carry out as your master's thesis. A reader should finish it knowing what you will ask, why it matters, what you expect to find, how you will find out, and why your plan is realistic. You are not reporting results: this is a plan, argued well enough that a supervisor or an ethics committee could approve it.
 
-Most of the material already exists. Class 2 gave you your RQ, and the first draft gives you the search, analysis, synthesis and gaps. Class 6 gave you a hypothesis and the chain from gap to result; Class 7 an ethics choice; Class 8 a method, risks and a pilot; Class 9 a revision plan; Class 11 a data plan. The proposal pulls these into one argument and fills in what's missing.
+Most of the material already exists. Class 2 gave you your RQ, and the first draft gives you the search, analysis, synthesis and gaps. Class 6 gave you a hypothesis and the chain from gap to result; Class 7 an ethics choice; Class 8 a method, risks and a pilot; Classes 9 and 10 reviews and a revision plan; Class 11 a data plan. The proposal pulls these into one argument and fills in what's missing.
 
 ## How to submit
 
