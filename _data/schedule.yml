@@ -91,6 +91,8 @@ classes:
     date: 2027-03-05
     topic: Peer review intensive (first draft)
     unit: 4
+    read:
+      - {label: peer review session, url: /assignments/peer-review/}
     assign: {label: Research proposal, url: /assignments/research-proposal/}
   - n: 10
     week: 6
@@ -142,18 +144,10 @@ deadlines:
     label: Learning log entry 3 (DuST)
     date: 2027-03-03
     time: "23:59"
-  - id: draft_review
-    label: Peer review of the first draft (FeedbackFruits)
-    date: 2027-03-03
-    time: "23:59"
   - id: blog_due
     url: /assignments/communication-portfolio/
     label: "Communication portfolio: blog post"
     date: 2027-03-07
-    time: "23:59"
-  - id: blog_review
-    label: Peer review of two blog posts (FeedbackFruits)
-    date: 2027-03-14
     time: "23:59"
   - id: poster_pdf
     url: /assignments/communication-portfolio/

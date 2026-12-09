@@ -8,14 +8,13 @@ parent:
 
 # Communication portfolio
 
-**Weight:** 20% (plus 5% for peer review)
+**Weight:** 20%
 
 **Assigned:** Class 8, {% include classdate.html n="8" %}
 
 **Parts and deadlines:**
 
 - Blog post: {% include deadline.html id="blog_due" time="y" %}
-- Peer review of two blog posts: {% include deadline.html id="blog_review" time="y" %} (FeedbackFruits)
 - Poster PDF: {% include deadline.html id="poster_pdf" time="y" %}
 - Research Futures (poster feedback): Class 12, {% include classdate.html n="12" fmt="medium" %} (bring a printout or the PDF on a laptop)
 - Printed poster and presentation: Class 13, {% include classdate.html n="13" %}, in class, followed by a Q&A w/ guests
@@ -68,9 +67,8 @@ Upload the PDF to BrightSpace by {% include deadline.html id="poster_pdf" fmt="m
 - Be ready for questions from staff, guests and classmates
 - During the session, evaluate the three classmates' posters assigned to you, on the form provided. Your scores count towards their presentation mark
 
-## Peer review (5%)
+## Peer feedback
 
-- Blog post: review two classmates' posts in FeedbackFruits by {% include deadline.html id="blog_review" fmt="medium" %}
 - Poster: Research Futures notes in Class 12 and the evaluation form in Class 13
 
 Write the comments you'd want to receive: specific (point to a sentence or element), explained (say why), and doable (suggest a fix or a question to answer).

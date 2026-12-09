@@ -1,0 +1,58 @@
+---
+title: Peer review session
+section: Content
+parent:
+  title: Assignments
+  url: /assignments/
+---
+
+# Peer review session
+
+**Weight:** 10% (two reviews, 5% each, pass/fail)
+
+**When:** Class 9, {% include classdate.html n="9" %}, in class
+
+**Reviewing:** two classmates' first drafts, printed
+
+## Why we do this on paper
+
+Anyone can ask an LLM for feedback. A university class gives you something else: readers who know your field, and the chance to learn from them and with them. Reading a peer's draft closely, with nothing else open, helps you:
+
+- read critically and analytically
+- see the strengths and weaknesses in your own draft by finding them in someone else's
+- learn how a reader actually moves through a text
+- practise giving, receiving and using feedback
+- take part in research as a shared effort
+
+So the session is offline: laptops and phones away, printed drafts, pens.
+
+## How it works
+
+1. I print the first drafts you submitted in BrightSpace and give each of you two drafts and two review forms.
+2. You read each draft closely, alone, and write your review on the form.
+3. In groups of four, reviewers explain their main observations and recommendations. Authors respond and ask questions.
+
+## The review form
+
+Each review answers these five questions:
+
+1. Is the main argument clear? Are there places where the author jumps from one idea to another without explaining the connection?
+2. Is the argument convincing? Are the main claims supported by enough evidence and references?
+3. Is anything unclear or missing? Where did you have to read something twice, or where would you like more explanation?
+4. What works particularly well? Which ideas, arguments or sections are interesting, convincing or well developed?
+5. What is the most important change the author could make to strengthen the draft?
+
+## Grading
+
+Each review is graded pass/fail. A review passes if it:
+
+1. refers to specific examples from the text, not only general comments
+2. names both strengths and areas for improvement
+3. gives constructive, actionable suggestions
+4. is respectful and explains why something could be improved
+
+## What happens to your reviews
+
+I keep the written reviews. They are not passed to the authors, so you can be honest and critical, and still constructive. After class I read the drafts and your reviews, and I give each author feedback on their draft that draws on my own reading and on the peer observations from the group discussion. You get that feedback in Class 10, {% include classdate.html n="10" fmt="medium" %}, the writing + revision clinic.
+
+If you miss Class 9, tell me beforehand. You then review two drafts on paper in person with me.

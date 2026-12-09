@@ -8,21 +8,19 @@ parent:
 
 # First draft
 
-**Weight:** 10% (plus 5% for your peer reviews of two classmates' drafts)
+**Weight:** 10%
 
 **Assigned:** Class 4, {% include classdate.html n="4" %}
 
 **Due:** {% include deadline.html id="draft_due" time="y" %}
 
-**Peer review due:** {% include deadline.html id="draft_review" time="y" %} (FeedbackFruits)
-
-**Used in:** Class 9, {% include classdate.html n="9" %} (peer review intensive)
+**Used in:** Class 9, {% include classdate.html n="9" %} ([peer review session]({{ '/assignments/peer-review/' | relative_url }}))
 
 ## Purpose
 
 Transform your literature search into critical analysis. Move from discovering research to evaluating it: identifying patterns, contradictions, and real opportunities for contribution.
 
-**Important context:** The first draft is the basis for the course's main peer review round. Two classmates review it in FeedbackFruits by {% include deadline.html id="draft_review" fmt="medium" %}, and in Class 9 ({% include classdate.html n="9" fmt="medium" %}) we work through those reviews together. It's the first version of your proposal's literature section, so this work feeds directly into collaborative feedback and into the proposal.
+**Important context:** The first draft is the basis for the course's main peer review round. I print your draft for Class 9 ({% include classdate.html n="9" fmt="medium" %}), where two classmates read it closely on paper and write a review. It's the first version of your proposal's literature section, so this work feeds directly into collaborative feedback and into the proposal.
 
 ## How to submit
 
