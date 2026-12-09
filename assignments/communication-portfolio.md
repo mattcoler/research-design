@@ -15,6 +15,7 @@ parent:
 **Parts and deadlines:**
 
 - Blog post: {% include deadline.html id="blog_due" time="y" %}
+- Blog swap (not graded): Class 10, {% include classdate.html n="10" fmt="medium" %}
 - Poster PDF: {% include deadline.html id="poster_pdf" time="y" %}
 - Research Futures (poster feedback): Class 12, {% include classdate.html n="12" fmt="medium" %} (bring a printout or the PDF on a laptop)
 - Printed poster and presentation: Class 13, {% include classdate.html n="13" %}, in class, followed by a Q&A w/ guests
@@ -69,6 +70,7 @@ Upload the PDF to BrightSpace by {% include deadline.html id="poster_pdf" fmt="m
 
 ## Peer feedback
 
+- Blog post: a 10-minute swap in Class 10, {% include classdate.html n="10" fmt="medium" %}. You read a classmate's printed post and write three lines at the bottom: what works, where you got lost, one change. You get yours back and tape it into your learning log notebook. Not graded.
 - Poster: Research Futures notes in Class 12 and the evaluation form in Class 13
 
 Write the comments you'd want to receive: specific (point to a sentence or element), explained (say why), and doable (suggest a fix or a question to answer).
