@@ -13,8 +13,7 @@ Each brief includes its rubric. Weights are in the [syllabus]({{ '/syllabus/' | 
 | [First draft]({{ '/assignments/first-draft/' | relative_url }}): literature section of your proposal | 10% |
 | [Peer review session]({{ '/assignments/peer-review/' | relative_url }}): two reviews of classmates' first drafts in Class 9, pass/fail, 5% each | 10% |
 | [Communication portfolio]({{ '/assignments/communication-portfolio/' | relative_url }}): blog post, poster, presentation | 20% |
-| [Research proposal]({{ '/assignments/research-proposal/' | relative_url }}) | 45% |
-| Participation, self-assessed | 5% |
+| [Research proposal]({{ '/assignments/research-proposal/' | relative_url }}) | 50% |
 
 Peer feedback on the blog post (Class 10) and the poster (Classes 12 and 13) is part of the portfolio and isn't graded separately.
 

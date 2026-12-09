@@ -161,10 +161,6 @@ deadlines:
     label: Learning log entry 5 (looking back)
     date: 2027-03-21
     time: "23:59"
-  - id: participation
-    label: Participation self-assessment
-    date: 2027-03-21
-    time: "23:59"
   - id: proposal_due
     url: /assignments/research-proposal/
     label: Research proposal

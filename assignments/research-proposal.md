@@ -8,7 +8,7 @@ parent:
 
 # Research proposal
 
-**Weight:** 45%
+**Weight:** 50%
 
 **Due:** {% include deadline.html id="proposal_due" %} (exact date and time in BrightSpace)
 
