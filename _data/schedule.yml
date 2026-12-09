@@ -28,7 +28,7 @@ units:
     name: Research communication
 
 # Each class can list handouts to read (read), an assignment it launches
-# (assign), and the learning log entry written at the end (log).
+# (assign, no longer shown on the schedule page), and the learning log entry written at the end (log).
 # These rarely change.
 classes:
   - n: 1
