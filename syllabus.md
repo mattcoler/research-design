@@ -33,13 +33,12 @@ Dates, handouts and deadlines are on the [schedule]({{ '/schedule/' | relative_u
 | :---- | :---- |
 | [Learning log]({{ '/assignments/learning-log/' | relative_url }}) | 10% |
 | [First draft]({{ '/assignments/first-draft/' | relative_url }}) | 10% |
-| Peer review of the first draft | 5% |
+| [Peer review session]({{ '/assignments/peer-review/' | relative_url }}) (Class 9, two reviews) | 10% |
 | [Communication portfolio]({{ '/assignments/communication-portfolio/' | relative_url }}): blog post, poster, presentation | 20% |
-| Peer review of the communication portfolio | 5% |
 | [Research proposal]({{ '/assignments/research-proposal/' | relative_url }}) | 45% |
 | Participation | 5% |
 
-The learning log and the peer reviews are graded for completion. The first draft, the portfolio and the proposal are graded with the rubric in each brief. Peer reviews run in FeedbackFruits.
+The learning log is graded for completion. The two peer reviews you write in Class 9 are graded pass/fail, 5% each, against the criteria on the peer review page. The first draft, the portfolio and the proposal are graded with the rubric in each brief.
 
 You write the first draft, the blog post and the proposal in Google Docs and share them through BrightSpace, so the version history is visible. The learning log you write by hand.
 

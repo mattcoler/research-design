@@ -4,7 +4,7 @@ Public course site for Research Design, MSc Speech Technology, University of Gro
 
 Live site: https://mattcoler.github.io/research-design/
 
-The site holds the course material that stays stable from year to year. BrightSpace holds everything specific to one cohort (announcements, submissions, FeedbackFruits, grades, rooms) and is authoritative if the two differ.
+The site holds the course material that stays stable from year to year. BrightSpace holds everything specific to one cohort (announcements, submissions, grades, rooms) and is authoritative if the two differ.
 
 ## How the site is built
 
