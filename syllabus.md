@@ -39,7 +39,7 @@ Dates, handouts and deadlines are on the [schedule]({{ '/schedule/' | relative_u
 
 The learning log is graded for completion. The two peer reviews you write in Class 9 are graded pass/fail, 5% each, against the criteria on the peer review page. The first draft, the portfolio and the proposal are graded with the rubric in each brief.
 
-You write the first draft, the blog post and the proposal in Google Docs and share them through BrightSpace, so the version history is visible. The learning log you write by hand.
+You write the first draft, the blog post and the proposal in Google Docs and share the links in BrightSpace with edit access, so the version history is visible. The learning log you write by hand.
 
 ## AI policy
 

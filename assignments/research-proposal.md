@@ -26,7 +26,7 @@ Most of the material already exists. Class 2 gave you your RQ, and the first dra
 
 ## How to submit
 
-Write the proposal directly in Google Docs. Continuing in your first draft document is fine, and makes the history easier to follow. Share the link in BrightSpace with View access before the deadline, so I can see the full version history: when text was added, revised, moved or deleted. The assignment assesses how you develop and refine the proposal, as well as the final text. Documents that show a single bulk insertion of text or minimal revision will not be accepted for full credit.
+Write the proposal directly in Google Docs. Continuing in your first draft document is fine, and makes the history easier to follow. Share the link in BrightSpace with Edit access before the deadline, so I can see the full version history: when text was added, revised, moved or deleted. The assignment assesses how you develop and refine the proposal, as well as the final text. Documents that show a single bulk insertion of text or minimal revision will not be accepted for full credit.
 
 - ✅ Good signs: writing over many sessions, visible revision and reorganisation, sections that change after feedback
 - ⚠️ Warning signs: large blocks inserted at once, almost no edits, perfectly formatted on first draft
@@ -117,4 +117,4 @@ Each criterion is scored at three levels: full points when it is fully met, half
 - Read your abstract, then the methods. Do they describe the same study?
 - Can a reader find your research question and hypothesis in under a minute?
 - Does every claim about the literature have a citation?
-- Is the link set to View access, and is it the right document?
+- Is the link set to Edit access, and is it the right document?
