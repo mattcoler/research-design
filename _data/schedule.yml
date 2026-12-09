@@ -58,6 +58,7 @@ classes:
     unit: 2
     read:
       - {label: MERC, url: /frameworks/merc/}
+      - {label: optional reading, url: /frameworks/merc/#optional-reading}
       - {label: peer review guidelines, url: /frameworks/peer-review/}
     assign: {label: First draft, url: /assignments/first-draft/}
   - n: 5

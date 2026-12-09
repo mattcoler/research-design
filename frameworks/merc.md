@@ -105,6 +105,16 @@ After analyzing 2+ papers, compare methodological approaches and identify patter
 - Where do studies complement or contradict each other?
 - What theoretical insights emerge from considering both studies together?
 
+## Optional reading
+
+These papers help you judge methodology and evidence in speech and machine learning papers. None is required. The first three are the most relevant to MERC.
+
+- Ferrer, L., Scharenborg, O., & Bäckström, T. (2024). *Good practices for evaluation of machine learning systems* (working draft, v1.0). arXiv:2412.03700. <https://arxiv.org/abs/2412.03700>. Practical guidance on test data, metrics, baselines and confidence intervals, with examples from speech. Start with the sections on data splits and leakage (2.1, 2.2, 2.4 to 2.6), metrics (3.1, 3.5, 3.6) and confidence intervals (4.1, 4.2).
+- Szymański, P., Żelasko, P., Morzy, M., Szymczak, A., Żyła-Hoppe, M., Banaszczak, J., Augustyniak, Ł., Mizgajski, J., & Carmiel, Y. (2020). *WER we are and WER we think we are*. arXiv:2010.03432. <https://arxiv.org/abs/2010.03432>. The authors argue that the WERs reported on popular benchmarks are too optimistic. Read it as a worked example, then appraise it with MERC: it's a preprint with a small test set that can't be reproduced.
+- Lipton, Z. C., & Steinhardt, J. (2018). *Troubling trends in machine learning scholarship*. arXiv:1807.03341. <https://arxiv.org/abs/1807.03341>. Four patterns to watch for: speculation presented as explanation, gains credited to the wrong source, mathiness, and misused language. An opinion piece with examples mostly from vision and general deep learning.
+- Kapoor, S., et al. (2024). REFORMS (full reference below). A 32-item checklist for studies that use a model's performance as evidence for a scientific claim. It fits some speech papers and not others.
+- Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review, 37*(3). <https://doi.org/10.1145/1273445.1273458>. A short guide to reading in three passes, with five questions to ask after the first. General, not specific to speech.
+
 ## References
 
 Kapoor, S., Cantrell, E. M., Peng, K., Pham, T. H., Bail, C. A., Gundersen, O. E., Hofman, J. M., Hullman, J., Lones, M. A., Malik, M. M., Nanayakkara, P., Poldrack, R. A., Raji, I. D., Roberts, M., Salganik, M. J., Serra-Garcia, M., Stewart, B. M., Vandewiele, G., & Narayanan, A. (2024). REFORMS: Consensus-based recommendations for machine-learning-based science. *Science Advances, 10*(18), eadk3452. <https://doi.org/10.1126/sciadv.adk3452>
