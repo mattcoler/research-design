@@ -9,10 +9,12 @@ wide: true
 
 # Schedule
 
-The course week by week, {{ s.year }}. Framework and game names link to their handouts. The Assignment column shows what each class sets, including learning log entries; the Due column shows deadlines between classes, in date order. Prep tasks and readings are in BrightSpace.
+The course week by week, {{ s.year }}. Framework and game names link to their handouts.
+
+The **Set in class** column shows the written assignment a class launches, and the learning log entry you write at the end of it. The **Due** rows are deadlines, in date order between classes. They match up only in part. The first draft is set in Class 4 and due on 28 February. The research proposal is set in Class 9 and due in the exam period. Log entries 1, 2 and 4 are written in class and have no deadline. Log entries 3 (DuST) and 5 (after the poster session) are written outside class, so they show up only under Due. Prep tasks and readings are in BrightSpace.
 
 <table class="schedule">
-<thead><tr><th>Date</th><th>Class</th><th>Topic</th><th>Assignment</th><th>Due</th></tr></thead>
+<thead><tr><th>Date</th><th>Class</th><th>Topic</th><th>Set in class</th><th>Due</th></tr></thead>
 <tbody>
 {%- for c in s.classes %}
 {%- assign cd = c.date | date: "%Y%m%d" -%}
