@@ -79,7 +79,7 @@ classes:
     unit: 4
     read:
       - {label: card game, url: /games/#ethics-card-game}
-      - {label: peer review reading, url: /assignments/peer-review/#reading-for-class-8}
+      - {label: peer review readings, url: /assignments/peer-review/#readings-for-class-8}
     log: 2
   - n: 8
     week: 4
