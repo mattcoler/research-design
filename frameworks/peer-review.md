@@ -8,7 +8,7 @@ parent:
 
 # Peer review guidelines for research analysis
 
-Peer review is central to research practice. This handout provides guidelines for giving and receiving constructive feedback on critical analysis and synthesis work, preparing you for collaborative activities in Class 4 and throughout your research career.
+Peer review is central to research practice. This handout provides guidelines for giving and receiving constructive feedback on critical analysis and synthesis work, preparing you for the peer review session in Class 9 and throughout your research career.
 
 ## Effective peer review
 
@@ -131,7 +131,7 @@ During the literature analysis and synthesis activities, focus feedback on:
 
 ## Note
 
-Effective peer review creates a culture where rigorous critique and generous support coexist. You're preparing to give good feedback in Class 4, and to take part in the scholarly community where peer review is central to advancing knowledge. The skills you develop here (critical evaluation, constructive feedback, and gracious reception of critique) will serve you throughout your research career.
+Effective peer review creates a culture where rigorous critique and generous support coexist. You're preparing to give good feedback in Class 9, and to take part in the scholarly community where peer review is central to advancing knowledge. The skills you develop here (critical evaluation, constructive feedback, and gracious reception of critique) will serve you throughout your research career.
 
 ## References
 

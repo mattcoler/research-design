@@ -58,8 +58,7 @@ classes:
     unit: 2
     read:
       - {label: MERC, url: /frameworks/merc/}
-      - {label: optional reading, url: /frameworks/merc/#optional-reading}
-      - {label: peer review guidelines, url: /frameworks/peer-review/}
+      - {label: Class 4 readings, url: /frameworks/merc/#readings-for-class-4}
     assign: {label: First draft, url: /assignments/first-draft/}
   - n: 5
     week: 3
@@ -94,6 +93,7 @@ classes:
     topic: Peer review session (first draft)
     unit: 4
     read:
+      - {label: peer review guidelines, url: /frameworks/peer-review/}
       - {label: peer review session, url: /assignments/peer-review/}
     assign: {label: Research proposal, url: /assignments/research-proposal/}
   - n: 10

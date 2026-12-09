@@ -14,7 +14,7 @@ parent:
 
 **Reviewing:** two classmates' first drafts, printed
 
-**Preparation:** the two readings for Class 8 (below), and Class 8 itself, where we discuss peer review and walk through this session
+**Preparation:** the two readings for Class 8 (below), Class 8 itself, where we discuss peer review and walk through this session, and then the guidelines handout and the MIT video
 
 ## Why we do this on paper
 
@@ -32,7 +32,7 @@ So the session is offline: laptops and phones away, printed drafts, pens.
 
 Read Kelly, Sadeghieh and Adeli (2014), [Peer review in scientific publications: benefits, critiques, & a survival guide](https://pmc.ncbi.nlm.nih.gov/articles/PMC4975196), EJIFCC 25(3), 227-243. It's open access. Note what peer review is for and one thing it gets wrong.
 
-Also read Liang et al. (2024), [Can large language models provide useful feedback on research papers? A large-scale empirical analysis](https://par.nsf.gov/biblio/10617069), NEJM AI 1(8). The publisher's version is paywalled; this is the free public-access copy. Note what the study measured and one limit of the feedback GPT-4 gave. We open the second half of Class 8 with a discussion of both readings, and I then cover the history of peer review and good practice. The [peer review guidelines]({{ '/frameworks/peer-review/' | relative_url }}) from Class 4 still apply.
+Also read Liang et al. (2024), [Can large language models provide useful feedback on research papers? A large-scale empirical analysis](https://par.nsf.gov/biblio/10617069), NEJM AI 1(8). The publisher's version is paywalled; this is the free public-access copy. Note what the study measured and one limit of the feedback GPT-4 gave. We open the second half of Class 8 with a discussion of both readings, and I then cover the history of peer review and good practice. After Class 8, read the [peer review guidelines]({{ '/frameworks/peer-review/' | relative_url }}) and watch [No One Writes Alone: Peer Review in the Classroom](https://youtu.be/tY8CX0J3ILc), a video from MIT of about six minutes. Both are preparation for the session.
 
 ## How it works
 
