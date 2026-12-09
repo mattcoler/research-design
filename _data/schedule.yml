@@ -58,7 +58,7 @@ classes:
     unit: 2
     read:
       - {label: MERC, url: /frameworks/merc/}
-      - {label: peer review guidelines, url: /frameworks/peer-review/}
+      - {label: Class 4 readings, url: /frameworks/merc/#readings-for-class-4}
     assign: {label: First draft, url: /assignments/first-draft/}
   - n: 5
     week: 3
@@ -79,25 +79,27 @@ classes:
     unit: 4
     read:
       - {label: card game, url: /games/#ethics-card-game}
+      - {label: peer review readings, url: /assignments/peer-review/#readings-for-class-8}
     log: 2
   - n: 8
     week: 4
     date: 2027-02-26
-    topic: Methodology, feasibility + pilot studies
+    topic: Methodology, feasibility, pilots + peer review
     unit: 4
     assign: {label: Communication portfolio, url: /assignments/communication-portfolio/}
   - n: 9
     week: 5
     date: 2027-03-05
-    topic: Peer review intensive (first draft)
+    topic: Peer review session (first draft)
     unit: 4
     read:
+      - {label: peer review guidelines, url: /frameworks/peer-review/}
       - {label: peer review session, url: /assignments/peer-review/}
     assign: {label: Research proposal, url: /assignments/research-proposal/}
   - n: 10
     week: 6
     date: 2027-03-09
-    topic: Writing + revision clinic
+    topic: Review discussion, blog swap + revision clinic
     unit: 5
   - n: 11
     week: 6
@@ -157,10 +159,6 @@ deadlines:
   - id: log_final
     url: /assignments/learning-log/#entry-5
     label: Learning log entry 5 (looking back)
-    date: 2027-03-21
-    time: "23:59"
-  - id: participation
-    label: Participation self-assessment
     date: 2027-03-21
     time: "23:59"
   - id: proposal_due

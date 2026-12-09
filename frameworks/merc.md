@@ -8,7 +8,7 @@ parent:
 
 # MERC: critical analysis of research papers
 
-Critical appraisal is the systematic evaluation of research to judge trustworthiness, value, and relevance (Young & Solomon, 2009). The MERC framework, adapted from other critical appraisal methodologies (CASP, 2018), helps you evaluate research papers in speech tech. It asks four questions of each paper:
+Critical appraisal is the systematic evaluation of research to judge trustworthiness, value, and relevance. The MERC framework helps you evaluate research papers in speech tech. For studies that use machine learning as evidence for a scientific claim, the REFORMS checklist (Kapoor et al., 2024) lists what such a study should report about its data, models and evaluation, and is a useful companion when you judge methodology and evidence. It asks four questions of each paper:
 
 - **M**ethodology: are the research methods appropriate and rigorous for addressing the research question?
 - **E**vidence: how strong is the evidence presented? Are claims supported by the data?
@@ -105,12 +105,20 @@ After analyzing 2+ papers, compare methodological approaches and identify patter
 - Where do studies complement or contradict each other?
 - What theoretical insights emerge from considering both studies together?
 
+## Readings for Class 4
+
+Everyone reads Keshav (2007). You also read one of two papers; your group is in BrightSpace. In class you pair up with someone who read the other paper and use the evaluation guide's checks on the WER paper.
+
+- Everyone: Keshav, S. (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review, 37*(3). <https://doi.org/10.1145/1273445.1273458>. A short guide to reading in three passes, with five questions to ask after the first (category, context, correctness, contributions, clarity).
+- Group A: Ferrer, L., Scharenborg, O., & Bäckström, T. (2024). *Good practices for evaluation of machine learning systems* (working draft, v1.0). arXiv:2412.03700. <https://arxiv.org/abs/2412.03700>. Practical guidance on test data, metrics, baselines and confidence intervals, with examples from speech. Read the sections on data splits and leakage (2.1, 2.2, 2.4 to 2.6), metrics (3.1, 3.5, 3.6) and confidence intervals (4.1, 4.2).
+- Group B: Szymański, P., Żelasko, P., Morzy, M., Szymczak, A., Żyła-Hoppe, M., Banaszczak, J., Augustyniak, Ł., Mizgajski, J., & Carmiel, Y. (2020). *WER we are and WER we think we are*. arXiv:2010.03432. <https://arxiv.org/abs/2010.03432>. The authors argue that the WERs reported on popular benchmarks are too optimistic. Read it as a worked example, and appraise it as you would any paper: it's a preprint with a small test set that can't be reproduced.
+
+## Optional reading
+
+- Kapoor, S., et al. (2024). REFORMS (full reference below). A 32-item checklist for studies that use a model's performance as evidence for a scientific claim. It fits some speech papers and not others.
+
 ## References
 
-CASP (Critical Appraisal Skills Programme). (2018). *CASP checklists*. Oxford: CASP UK. Retrieved from <https://casp-uk.net/casp-tools-checklists/>
-
-Greenhalgh, T. (2019). *How to read a paper: The basics of evidence-based medicine and healthcare* (6th ed.). Hoboken, NJ: Wiley-Blackwell.
-
-Young, J. M., & Solomon, M. J. (2009). How to critically appraise an article. *Nature Clinical Practice Gastroenterology & Hepatology, 6*(2), 82-91.
+Kapoor, S., Cantrell, E. M., Peng, K., Pham, T. H., Bail, C. A., Gundersen, O. E., Hofman, J. M., Hullman, J., Lones, M. A., Malik, M. M., Nanayakkara, P., Poldrack, R. A., Raji, I. D., Roberts, M., Salganik, M. J., Serra-Garcia, M., Stewart, B. M., Vandewiele, G., & Narayanan, A. (2024). REFORMS: Consensus-based recommendations for machine-learning-based science. *Science Advances, 10*(18), eadk3452. <https://doi.org/10.1126/sciadv.adk3452>
 
 *Prepared for Research Design (MSc Speech Technology), University of Groningen*
