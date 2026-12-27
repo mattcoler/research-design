@@ -55,6 +55,12 @@ Check every source you cite. A fabricated reference, or a claim credited to a so
 
 I don't want to read AI-generated text, and I don't much want to read AI-polished text either. It's flat, and it hides you. I want your own words and your own voice, rough edges included. Writing is thinking. Don't outsource your thinking.
 
+## Research in this course
+
+This course is part of a classroom action research project funded by the Open Education Incubator Fund. The goal is to improve how research design is taught and to publish open teaching materials. As part of it, I collect short questionnaires and a methods quiz at the start and end of the course, run focus groups in Classes 2, 7, 11 and 13, and take observation notes, together with intern observers who attend on 5 Feb, 23 Feb, 12 Mar and 19 Mar. I may also use your learning logs, peer-review forms and proposals.
+
+The course activities are the same for everyone. You decide whether I may use your data for research, and you can change your mind at any time. It has no effect on your grade. The information letter and consent form are in BrightSpace.
+
 ## Attendance
 
 The course assumes you attend every class. If illness or something unforeseeable keeps you away, tell me as soon as you can.

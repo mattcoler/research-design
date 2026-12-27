@@ -46,7 +46,7 @@ There is no right answer on any card. What matters is which value you were willi
 | Benefit | The people affected gain from it |
 | Your career | Publishing, funding, finishing on time |
 
-The dilemma cards are handed out in class. In the second half of the class you write a dilemma card from your own project and play it with someone from another group.
+The dilemma cards are handed out in class. In the second half of the class you write a dilemma card from your own project and play it with someone from another group. With your consent, cards you write may be reused in open teaching materials.
 
 [Learning log entry 2]({{ '/assignments/learning-log/' | relative_url }}#entry-2) follows at the end of the class.
 
