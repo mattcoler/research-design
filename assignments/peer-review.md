@@ -38,7 +38,7 @@ Also read Liang et al. (2024), [Can large language models provide useful feedbac
 
 1. I print the first drafts you submitted in BrightSpace and give each of you two drafts and two review forms.
 2. You read each draft closely, alone, and write your review on the form. You have about 35 minutes for each.
-3. In Class 10, {% include classdate.html n="10" fmt="medium" %}, you discuss the reviews in groups of four. Reviewers explain their main observations and recommendations. Authors respond and ask questions.
+3. In Class 10, {% include classdate.html n="10" fmt="medium" %}, you discuss the reviews in groups of four. Reviewers explain their main observations and recommendations. Authors respond and ask questions. We reserve at least 10 minutes for this discussion.
 
 ## The review form
 
