@@ -13,6 +13,15 @@ Lecturer: Dr Matt Coler, [m.coler@rug.nl](mailto:m.coler@rug.nl)
 
 You learn to formulate research questions, conduct systematic lit reviews, design sound methodologies, and communicate your research. By the end you have a complete research proposal on a speech technology topic, a springboard for your master's thesis.
 
+## Learning outcomes
+
+Upon the successful completion of this course, students will be able to:
+
+1. perform a critical, targeted literature review in the field of speech technology
+2. elaborate testable, falsifiable hypotheses based on the state-of-the-art in speech technology
+3. elaborate on standard experimental procedures based on open science values
+4. provide and receive critical peer review in a constructive way
+
 ## How the course runs
 
 Seven teaching weeks, two 105-minute classes a week, {{ s.days }}, {{ s.time }}: {{ s.classes.size }} classes plus a field trip. Each of the five units builds on the one before:
@@ -32,7 +41,7 @@ Dates, handouts and deadlines are on the [schedule]({{ '/schedule/' | relative_u
 | Component | Weight |
 | :---- | :---- |
 | [Learning log]({{ '/assignments/learning-log/' | relative_url }}) | 10% |
-| [First draft]({{ '/assignments/first-draft/' | relative_url }}) | 10% |
+| [First draft]({{ '/assignments/first-draft/' | relative_url }}) of the proposal's literature review | 10% |
 | [Peer review session]({{ '/assignments/peer-review/' | relative_url }}) (Class 9, two reviews) | 10% |
 | [Communication portfolio]({{ '/assignments/communication-portfolio/' | relative_url }}): blog post, poster, presentation | 20% |
 | [Research proposal]({{ '/assignments/research-proposal/' | relative_url }}) | 50% |
